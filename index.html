@@ -25,6 +25,16 @@
 <body>
   <a class="skip-link" href="#works">작품 목록으로 건너뛰기</a>
 
+  <nav class="topnav" aria-label="상단 바로가기">
+    <div class="topnav-in">
+      <a class="topnav-brand" href="#works"><span class="topnav-dot" aria-hidden="true"></span>사이다 회귀 웹툰관</a>
+      <a class="topnav-yt" href="https://www.youtube.com/@delisting2009webtoon" target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24" width="17" height="17" fill="currentColor" aria-hidden="true"><path d="M23.5 6.9a3 3 0 0 0-2.1-2.1C19.5 4.3 12 4.3 12 4.3s-7.5 0-9.4.5A3 3 0 0 0 .5 6.9C0 8.8 0 12 0 12s0 3.2.5 5.1a3 3 0 0 0 2.1 2.1c1.9.5 9.4.5 9.4.5s7.5 0 9.4-.5a3 3 0 0 0 2.1-2.1c.5-1.9.5-5.1.5-5.1s0-3.2-.5-5.1zM9.6 15.6V8.4L15.8 12l-6.2 3.6z"/></svg>
+        <span>청람 웹툰 유튜브</span><span class="topnav-arrow" aria-hidden="true">↗</span>
+      </a>
+    </div>
+  </nav>
+
   <header class="hero">
     <div class="hero-glow" aria-hidden="true"></div>
     <div class="hero-inner">
@@ -37,7 +47,7 @@
           <span class="yt-icon" aria-hidden="true">
             <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true"><path d="M23.5 6.9a3 3 0 0 0-2.1-2.1C19.5 4.3 12 4.3 12 4.3s-7.5 0-9.4.5A3 3 0 0 0 .5 6.9C0 8.8 0 12 0 12s0 3.2.5 5.1a3 3 0 0 0 2.1 2.1c1.9.5 9.4.5 9.4.5s7.5 0 9.4-.5a3 3 0 0 0 2.1-2.1c.5-1.9.5-5.1.5-5.1s0-3.2-.5-5.1zM9.6 15.6V8.4L15.8 12l-6.2 3.6z"/></svg>
           </span>
-          <span>유튜브 통합 채널</span>
+          <span>청람 웹툰 유튜브</span>
           <span class="yt-handle">@delisting2009webtoon</span>
         </a>
       </div>
@@ -45,8 +55,8 @@
       <ul class="stats" aria-label="작품 현황">
         <li><strong>5</strong><span>작품</span></li>
         <li><strong>2</strong><span>완결</span></li>
-        <li><strong>1</strong><span>연재 중</span></li>
-        <li><strong>2</strong><span>공개 준비 중</span></li>
+        <li><strong>2</strong><span>연재 중</span></li>
+        <li><strong>1</strong><span>공개 준비 중</span></li>
       </ul>
     </div>
   </header>
@@ -56,8 +66,8 @@
       <div class="tabs" role="group" aria-label="상태별로 보기">
         <button class="tab is-active" type="button" data-filter="all" aria-pressed="true">전체 <span class="tab-count">5</span></button>
         <button class="tab" type="button" data-filter="completed" aria-pressed="false">완결 <span class="tab-count">2</span></button>
-        <button class="tab" type="button" data-filter="ongoing" aria-pressed="false">연재 중 <span class="tab-count">1</span></button>
-        <button class="tab" type="button" data-filter="upcoming" aria-pressed="false">공개 준비 중 <span class="tab-count">2</span></button>
+        <button class="tab" type="button" data-filter="ongoing" aria-pressed="false">연재 중 <span class="tab-count">2</span></button>
+        <button class="tab" type="button" data-filter="upcoming" aria-pressed="false">공개 준비 중 <span class="tab-count">1</span></button>
       </div>
     </section>
 
@@ -101,8 +111,13 @@
             <div><dt>담당</dt><dd>홀리쉣</dd></div>
           </dl>
           <div class="actions">
-            <a class="btn btn-gold" href="https://danawooya-byte.github.io/life2-webtoon/" target="_blank" rel="noopener">메인 웹툰 <span aria-hidden="true">→</span></a>
-            <a class="btn btn-ghost" href="https://danawooya-byte.github.io/life2-webtoon/shorts/" target="_blank" rel="noopener">쇼츠 1~50화</a>
+            <button class="btn btn-play" type="button" data-shorts-open="life2" data-label="쇼츠 연속 보기" aria-label="인생 2회차: 루저의 역습 쇼츠 연속 보기">
+              <span class="play-ico" aria-hidden="true">▶</span>
+              <span class="play-main">쇼츠 연속 보기</span>
+              <span class="play-sub" data-shorts-resume="life2">1화부터 · 50화 연속</span>
+            </button>
+            <a class="btn btn-ghost" href="https://danawooya-byte.github.io/life2-webtoon/" target="_blank" rel="noopener">메인 웹툰 <span aria-hidden="true">→</span></a>
+            <a class="btn btn-ghost" href="https://danawooya-byte.github.io/life2-webtoon/shorts/" target="_blank" rel="noopener">쇼츠 페이지 1~50화 ↗</a>
           </div>
         </div>
       </article>
@@ -123,8 +138,13 @@
             <div><dt>담당</dt><dd>홀리쉣 · 유튜브 따나</dd></div>
           </dl>
           <div class="actions">
-            <a class="btn btn-gold" href="https://danawooya-byte.github.io/delisting-2009-webtoon/" target="_blank" rel="noopener">메인 웹툰 <span aria-hidden="true">→</span></a>
-            <a class="btn btn-ghost" href="https://danawooya-byte.github.io/delisting-2009-webtoon/shorts/" target="_blank" rel="noopener">쇼츠 1~50화</a>
+            <button class="btn btn-play" type="button" data-shorts-open="delisting" data-label="쇼츠 연속 보기" aria-label="상장폐지 날, 2009년으로 회귀했다 쇼츠 연속 보기">
+              <span class="play-ico" aria-hidden="true">▶</span>
+              <span class="play-main">쇼츠 연속 보기</span>
+              <span class="play-sub" data-shorts-resume="delisting">1화부터 · 50화 연속</span>
+            </button>
+            <a class="btn btn-ghost" href="https://danawooya-byte.github.io/delisting-2009-webtoon/" target="_blank" rel="noopener">메인 웹툰 <span aria-hidden="true">→</span></a>
+            <a class="btn btn-ghost" href="https://danawooya-byte.github.io/delisting-2009-webtoon/shorts/" target="_blank" rel="noopener">쇼츠 페이지 1~50화 ↗</a>
           </div>
         </div>
       </article>
@@ -134,18 +154,18 @@
         <div class="cover">
           <img src="assets/covers/closure-3star.jpg" alt="「폐업날, 미슐랭 3스타의 혀가 깨어났다」 표지 — 세 개의 황금 별 아래, 펼친 팬을 든 요리사" width="600" height="800" loading="lazy">
           <span class="badge badge-upcoming"><i class="dot" aria-hidden="true"></i>공개 준비 중</span>
-          <span class="ep-chip">1~18화 완성</span>
+          <span class="ep-chip">1~28화 완성</span>
         </div>
         <div class="body">
           <p class="genres"><span>요리 각성</span><span>사이다</span></p>
           <h2 class="title">「폐업날, 미슐랭 3스타의 혀가 깨어났다」</h2>
           <p class="desc">폐업 위기의 주방, 잠들어 있던 미슐랭 3스타의 혀가 깨어난다. 다시 일어서는 요리 각성 사이다.</p>
           <dl class="meta">
-            <div><dt>회차</dt><dd>1~18화 + 합본 3종</dd></div>
-            <div><dt>상태</dt><dd>제작 재개 대기</dd></div>
+            <div><dt>회차</dt><dd>1~28화 + 합본 5종 (29화 준비 완료)</dd></div>
+            <div><dt>상태</dt><dd>29화 준비 완료 · 제작 재개 대기</dd></div>
             <div><dt>담당</dt><dd>홀리쉣</dd></div>
           </dl>
-          <p class="note">아직 웹 링크가 없어요. 유튜브 채널 공개를 준비 중입니다.</p>
+          <p class="note">아직 웹 링크가 없어요. 1~28화와 5화 합본 5종까지 완성됐고, 청람 웹툰 채널 공개를 준비 중입니다.</p>
           <div class="actions">
             <span class="btn btn-disabled" aria-disabled="true">유튜브 공개 준비 중</span>
           </div>
@@ -153,23 +173,28 @@
       </article>
 
       <!-- ⑤ 요리·셰프 웹툰 쇼츠 -->
-      <article class="card card-upcoming" data-status="upcoming">
+      <article class="card" data-status="ongoing">
         <div class="cover">
           <img src="assets/covers/chef-shorts.jpg" alt="「요리·셰프 웹툰 쇼츠」 표지 — 라멘, 웍을 흔드는 셰프, 전골, 대파를 써는 칼질이 담긴 만화 컷" width="600" height="800" loading="lazy">
-          <span class="badge badge-upcoming"><i class="dot" aria-hidden="true"></i>공개 전환 대기</span>
-          <span class="ep-chip">총 30편</span>
+          <span class="badge badge-ongoing"><i class="dot" aria-hidden="true"></i>매일 19:00 연재 중</span>
+          <span class="ep-chip">EP.01~26 예약</span>
         </div>
         <div class="body">
           <p class="genres"><span>옴니버스</span><span>주방·셰프 단편</span></p>
           <h2 class="title">「요리·셰프 웹툰 쇼츠」</h2>
-          <p class="desc">주방과 셰프를 소재로 한 옴니버스 단편 시리즈. EP.01~17은 유튜브에 비공개 업로드 완료, EP.18~30은 업로드 대기.</p>
+          <p class="desc">주방과 셰프를 소재로 한 옴니버스 단편 시리즈. 청람 웹툰 채널에 EP.01~26이 매일 19:00 예약 발행 중이고, EP.27~30은 업로드 예정이에요.</p>
           <dl class="meta">
-            <div><dt>회차</dt><dd>총 30편 (EP.01~17 비공개 완료 · 18~30 대기)</dd></div>
+            <div><dt>회차</dt><dd>EP.01~26 예약 완료 (매일 19:00 · EP.27~30 예정)</dd></div>
+            <div><dt>기간</dt><dd>2026.12.26 ~ 2027.01.20 19:00 (EP.26까지)</dd></div>
             <div><dt>담당</dt><dd>노우</dd></div>
           </dl>
-          <p class="note">EP.01~17은 비공개 상태라, 공개 전환 후 유튜브 채널에서 시청할 수 있어요.</p>
+          <p class="note">매일 저녁 7시에 새 편이 올라와요. EP.27~30은 이어서 업로드될 예정입니다.</p>
           <div class="actions">
-            <a class="btn btn-ghost" href="https://www.youtube.com/@delisting2009webtoon" target="_blank" rel="noopener">유튜브 채널 @delisting2009webtoon <span aria-hidden="true">↗</span></a>
+            <a class="btn btn-yt" href="https://www.youtube.com/playlist?list=PLRN6koIaxjEE" target="_blank" rel="noopener">
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true"><path d="M23.5 6.9a3 3 0 0 0-2.1-2.1C19.5 4.3 12 4.3 12 4.3s-7.5 0-9.4.5A3 3 0 0 0 .5 6.9C0 8.8 0 12 0 12s0 3.2.5 5.1a3 3 0 0 0 2.1 2.1c1.9.5 9.4.5 9.4.5s7.5 0 9.4-.5a3 3 0 0 0 2.1-2.1c.5-1.9.5-5.1.5-5.1s0-3.2-.5-5.1zM9.6 15.6V8.4L15.8 12l-6.2 3.6z"/></svg>
+              <span>청람 웹툰 재생목록 보기</span>
+            </a>
+            <a class="btn btn-ghost" href="https://www.youtube.com/@delisting2009webtoon" target="_blank" rel="noopener">청람 웹툰 채널 ↗</a>
           </div>
         </div>
       </article>
@@ -182,13 +207,17 @@
   <footer class="site-footer">
     <p class="foot-brand">사이다 회귀 웹툰관</p>
     <p class="foot-links">
-      <a href="https://www.youtube.com/@delisting2009webtoon" target="_blank" rel="noopener">유튜브 @delisting2009webtoon</a>
+      <a href="https://www.youtube.com/@delisting2009webtoon" target="_blank" rel="noopener">청람 웹툰 유튜브 @delisting2009webtoon</a>
+      <span aria-hidden="true">·</span>
+      <a href="https://www.youtube.com/playlist?list=PLRN6koIaxjEE" target="_blank" rel="noopener">요리·셰프 웹툰 재생목록</a>
       <span aria-hidden="true">·</span>
       <a href="https://zibijjang-coder.github.io/joseon-webtoon/" target="_blank" rel="noopener">조선 아씨, 판을 뒤집다</a>
     </p>
-    <p class="foot-note">웹툰 5개 시리즈 아카이브 · 최종 업데이트 2026.12.26 · © 2026 지비</p>
+    <p class="foot-note">웹툰 5개 시리즈 아카이브 · 최종 업데이트 2026.12.27 · © 2026 지비</p>
   </footer>
 
+  <script src="shorts-data.js" defer></script>
+  <script src="player.js" defer></script>
   <script src="app.js" defer></script>
 </body>
 </html>
